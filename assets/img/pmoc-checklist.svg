@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="t"><title id="t">Ilustração de checklist do PMOC — Plano de Manutenção, Operação e Controle</title>
+<rect width="640" height="420" fill="#EAF4FF"/><rect x="180" y="40" width="280" height="350" rx="16" fill="#fff" stroke="#9DB8D8" stroke-width="3"/><rect x="260" y="24" width="120" height="36" rx="10" fill="#1565D8"/>
+<g font-family="Arial" font-size="20" font-weight="700" fill="#0A2342"><text x="214" y="108">PMOC</text></g>
+<g stroke-width="5" stroke-linecap="round" fill="none"><path d="M214 150l10 10 18-20" stroke="#18A058"/><path d="M214 200l10 10 18-20" stroke="#18A058"/><path d="M214 250l10 10 18-20" stroke="#18A058"/><path d="M214 300l10 10 18-20" stroke="#18A058"/><path d="M214 350l10 10 18-20" stroke="#9DB8D8"/></g>
+<g fill="#CFE3FA"><rect x="260" y="146" width="160" height="12" rx="6"/><rect x="260" y="196" width="130" height="12" rx="6"/><rect x="260" y="246" width="150" height="12" rx="6"/><rect x="260" y="296" width="110" height="12" rx="6"/><rect x="260" y="346" width="140" height="12" rx="6"/></g>
+<circle cx="520" cy="300" r="56" fill="#FF6B1A"/><path d="M496 300l16 16 32-34" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

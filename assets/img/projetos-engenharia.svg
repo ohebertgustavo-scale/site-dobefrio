@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="t"><title id="t">Ilustração de projeto de climatização com planta técnica</title>
+<rect width="640" height="420" fill="#0F3460"/><g stroke="#2E5C94" stroke-width="1"><path d="M0 40h640M0 80h640M0 120h640M0 160h640M0 200h640M0 240h640M0 280h640M0 320h640M0 360h640M0 400h640M40 0v420M80 0v420M120 0v420M160 0v420M200 0v420M240 0v420M280 0v420M320 0v420M360 0v420M400 0v420M440 0v420M480 0v420M520 0v420M560 0v420M600 0v420"/></g>
+<g stroke="#7FC0FF" stroke-width="4" fill="none"><rect x="120" y="80" width="400" height="260"/><path d="M120 200h180v140M300 80v60M400 200h120M400 200v140"/></g>
+<g fill="#FF6B1A"><rect x="170" y="110" width="60" height="18" rx="4"/><rect x="420" y="110" width="60" height="18" rx="4"/><rect x="170" y="260" width="60" height="18" rx="4"/><rect x="430" y="260" width="60" height="18" rx="4"/></g>
+<path d="M200 128v40h270v-40M200 260v-92M460 260v-92" stroke="#fff" stroke-width="3" stroke-dasharray="8 6" fill="none"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="t"><title id="t">Ilustração de sistema de ar condicionado VRF em edifício comercial</title>
+<defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF4FF"/><stop offset="1" stop-color="#CFE3FA"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1565D8"/><stop offset="1" stop-color="#0A2342"/></linearGradient></defs>
+<rect width="640" height="480" fill="url(#g1)"/>
+<rect x="70" y="120" width="300" height="320" rx="10" fill="url(#g2)"/>
+<g fill="#7FC0FF" opacity=".55">
+<rect x="100" y="150" width="60" height="44" rx="4"/><rect x="190" y="150" width="60" height="44" rx="4"/><rect x="280" y="150" width="60" height="44" rx="4"/>
+<rect x="100" y="220" width="60" height="44" rx="4"/><rect x="190" y="220" width="60" height="44" rx="4"/><rect x="280" y="220" width="60" height="44" rx="4"/>
+<rect x="100" y="290" width="60" height="44" rx="4"/><rect x="190" y="290" width="60" height="44" rx="4"/><rect x="280" y="290" width="60" height="44" rx="4"/></g>
+<rect x="180" y="370" width="80" height="70" rx="4" fill="#0A2342"/>
+<g><rect x="110" y="78" width="90" height="42" rx="6" fill="#fff" stroke="#9DB8D8" stroke-width="2"/><circle cx="135" cy="99" r="13" fill="none" stroke="#1565D8" stroke-width="3"/><circle cx="175" cy="99" r="13" fill="none" stroke="#1565D8" stroke-width="3"/></g>
+<g><rect x="230" y="78" width="90" height="42" rx="6" fill="#fff" stroke="#9DB8D8" stroke-width="2"/><circle cx="255" cy="99" r="13" fill="none" stroke="#1565D8" stroke-width="3"/><circle cx="295" cy="99" r="13" fill="none" stroke="#1565D8" stroke-width="3"/></g>
+<path d="M370 160h70v-60h60" stroke="#1565D8" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M370 250h90v-120h40" stroke="#FF6B1A" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="430" y="210" width="170" height="54" rx="10" fill="#fff" stroke="#9DB8D8" stroke-width="2"/><rect x="448" y="246" width="134" height="6" rx="3" fill="#CFE3FA"/><circle cx="582" cy="226" r="5" fill="#18A058"/>
+<g stroke="#7FC0FF" stroke-width="4" stroke-linecap="round" fill="none"><path d="M465 282c8 14 -8 24 0 38"/><path d="M515 282c8 14 -8 24 0 38"/><path d="M565 282c8 14 -8 24 0 38"/></g>
+<g transform="translate(540 90)" stroke="#1565D8" stroke-width="4" stroke-linecap="round" fill="none"><path d="M0-28V28M-24-14L24 14M-24 14L24-14"/></g>
+</svg>
