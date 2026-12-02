@@ -100,7 +100,7 @@ ul{padding-left:1.2em}
 
 /* ---------- Hero ---------- */
 .hero{position:relative;background:radial-gradient(1200px 500px at 85% -10%,rgba(46,134,245,.45),transparent 60%),linear-gradient(135deg,var(--navy) 0%,#0D2F5A 60%,#0F3B70 100%);color:#D6E5F7;overflow:hidden}
-.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:620px;height:620px;background:url("/assets/img/flocos.svg") center/contain no-repeat;opacity:.08;pointer-events:none}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:620px;height:620px;background:url("../img/flocos.svg") center/contain no-repeat;opacity:.08;pointer-events:none}
 .hero .container{position:relative;z-index:1;display:grid;gap:36px;padding:56px 0 64px}
 @media(min-width:980px){.hero .container{grid-template-columns:1.1fr .9fr;align-items:center;padding:72px 0 84px}}
 .hero h1{color:#fff}

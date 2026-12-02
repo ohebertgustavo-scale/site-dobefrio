@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://www.dobefrio.space/sitemap.xml
+Sitemap: https://ohebertgustavo-scale.github.io/site-dobefrio/sitemap.xml
